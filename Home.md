@@ -43,7 +43,7 @@ O algoritmo foi implementado para diversos consumidores e para diversos produtor
 
 ## Vídeos
 
-+ Interface gráfica da calculadora: [https://youtu.be/C2Ar9jpKjgc](https://youtu.be/C2Ar9jpKjgc)
++ Interface gráfica da calculadora: [https://youtu.be/XAB1vhxVHMo](https://youtu.be/XAB1vhxVHMo)
 + Proxy em funcionamento (Exercício 5): [https://youtu.be/V2ghomHixKc](https://youtu.be/V2ghomHixKc)
 
 ## Projeto Boot
