@@ -31,7 +31,9 @@ O código foi modificado de forma a contemplar alguns Try/Catch. Inicialmente fo
 
 + Implemente uma aplicação proxy que intermedia a comunicação entre um browser e a web.
 
-O exercício encontra-se ainda em execução. Apesar de ambas as interfaces, de comunicação com a web, e de comunicação com o browser estarem funcionando perfeitamente, a troca de informações entre ambas está com um bug ainda não identificado, possivelmente gerado na conversão de char[] para byte[], no momento de geração do OutputStream.
+Neste exercício foram aproveitadas as classes fornecidas em sala de aula: WebRetriever, que faz a interface com a web, e WebServe, que faz a interface com o browser.
+Foram implementadas modificações no método de resposta da WebRetriever, para que fosse gerada uma string, e não impresso diretamente no console.
+O método de resposta da WebServe também foi modificado, para transformar a request recebida em host + request, esses dados foram passados a um objeto WebRetriever, que retorna a string de resposta. Essa string é então enviada ao browser.
 
 ## Exercício 6
 
@@ -42,6 +44,7 @@ O algoritmo foi implementado para diversos consumidores e para diversos produtor
 ## Vídeos
 
 + Interface gráfica da calculadora: [https://youtu.be/C2Ar9jpKjgc](https://youtu.be/C2Ar9jpKjgc)
++ Proxy em funcionamento (Exercício 5): [https://youtu.be/V2ghomHixKc](https://youtu.be/V2ghomHixKc)
 
 ## Projeto Boot
 
