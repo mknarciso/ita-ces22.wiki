@@ -41,6 +41,6 @@ O algoritmo foi implementado para diversos consumidores e para diversos produtor
 
 ## Vídeos
 
-
++ Interface gráfica da calculadora: [https://youtu.be/C2Ar9jpKjgc](https://youtu.be/C2Ar9jpKjgc)
 
 
