@@ -51,7 +51,7 @@ Foram implementados testes para as principais operações da engine da calculado
 
 + 2º Bimestre:
 
-Testes em Junit na Calculadora (Exercício 7) :[https://youtu.be/](https://youtu.be/)
+Testes em Junit na Calculadora (Exercício 7) :[https://youtu.be/q6aF7BypAOQ](https://youtu.be/q6aF7BypAOQ)
 
 
 
