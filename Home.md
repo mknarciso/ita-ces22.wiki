@@ -47,12 +47,30 @@ O algoritmo foi implementado para diversos consumidores e para diversos produtor
 
 Foram implementados testes para as principais operações da engine da calculadora: Inserção de dígito, Adição, Subtração, Multiplicação, Divisão e Clear. Para a divisão foi testada inclusive a divisão por zero, onde se espera uma exceção.  
 
+## Exercício 8
+
++ Criar um programa para os seguintes padrões: Fábrica, Fábrica abstrata ou Builder; Ponte; e Mediador.
+
+Foram implementados 3 programas com testes para os padrões solicitados.
+
++ Fábrica
+
+Foi criado uma fábrica de aviões, que podem ter vários modelos ou submodelos, implementados através de classes e subclasses.
+
++ Bridge
+
+Foi implementando um sistema para conexão entre diversos dispositivos e diversos controladores, com características comuns (por exemplo volume), e outras diferenciáveis, tanto a partir do dispositivo como do controlador.
+
++ Mediador
+
+Foi montado um sistema básico de entrega de SMS para operadoras. Os usuários enviam mensagens à operadora com o destinatário, e podem solicitar à operadora mensagens endereçadas a eles. A operadora além de entregar as mensagens arquiva tanto as não entregues como as já entregues.
+
 ## Vídeos
 
 + 2º Bimestre:
 
-Testes em Junit na Calculadora (Exercício 7) :[https://youtu.be/q6aF7BypAOQ](https://youtu.be/q6aF7BypAOQ)
-
+Testes em Junit na Calculadora (Exercício 7): [https://youtu.be/q6aF7BypAOQ](https://youtu.be/q6aF7BypAOQ)
+Implementações com Design Patterns (Exercício 8): [https://youtu.be/](https://youtu.be/)
 
 
 + 1º Bimestre:
