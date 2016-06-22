@@ -70,6 +70,7 @@ Foi montado um sistema básico de entrega de SMS para operadoras. Os usuários e
 + 2º Bimestre:
 
 Testes em Junit na Calculadora (Exercício 7): [https://youtu.be/q6aF7BypAOQ](https://youtu.be/q6aF7BypAOQ)
+
 Implementações com Design Patterns (Exercício 8): [https://youtu.be/](https://youtu.be/)
 
 
