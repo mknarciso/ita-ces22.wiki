@@ -41,10 +41,22 @@ O método de resposta da WebServe também foi modificado, para transformar a req
 
 O algoritmo foi implementado para diversos consumidores e para diversos produtores concorrentes, operando em um mesmo marketplace (buffer). Com o uso de Threads, os inventários fornecidos pelos produtores não obedecem uma ordem cronológica, bem como os produtos recolhidos pelos consumidores. O programa foi modelado de forma a que cada consumidor saia com um pacote de produtos dentre os disponíveis, o que determina a finalização de cada pacote é o char espaço.
 
+## Exercício 7
+
++ Criar testes para a calculadora utilizando Junit.
+
+Foram implementados testes para as principais operações da engine da calculadora: Inserção de dígito, Adição, Subtração, Multiplicação, Divisão e Clear. Para a divisão foi testada inclusive a divisão por zero, onde se espera uma exceção.  
+
 ## Vídeos
 
-+ Interface gráfica da calculadora: [https://youtu.be/XAB1vhxVHMo](https://youtu.be/XAB1vhxVHMo)
-+ Proxy em funcionamento (Exercício 5): [https://youtu.be/V2ghomHixKc](https://youtu.be/V2ghomHixKc)
++ 2º Bimestre:
+
+Testes em Junit na Calculadora (Exercício 7) :[https://youtu.be/](https://youtu.be/)
+
++ 1º Bimestre:
+
+Interface gráfica da calculadora: [https://youtu.be/XAB1vhxVHMo](https://youtu.be/XAB1vhxVHMo)
+Proxy em funcionamento (Exercício 5): [https://youtu.be/V2ghomHixKc](https://youtu.be/V2ghomHixKc)
 
 ## Projeto Boot
 
