@@ -53,9 +53,12 @@ Foram implementados testes para as principais operações da engine da calculado
 
 Testes em Junit na Calculadora (Exercício 7) :[https://youtu.be/](https://youtu.be/)
 
+
+
 + 1º Bimestre:
 
 Interface gráfica da calculadora: [https://youtu.be/XAB1vhxVHMo](https://youtu.be/XAB1vhxVHMo)
+
 Proxy em funcionamento (Exercício 5): [https://youtu.be/V2ghomHixKc](https://youtu.be/V2ghomHixKc)
 
 ## Projeto Boot
