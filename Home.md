@@ -93,3 +93,7 @@ Proxy em funcionamento (Exercício 5): [https://youtu.be/V2ghomHixKc](https://yo
 + Commits: [https://github.com/adautobraz/ProjetoBoot/commits/master](https://github.com/adautobraz/ProjetoBoot/commits/master)
 + Wiki: [https://github.com/mknarciso/ProjetoBoot/wiki](https://github.com/mknarciso/ProjetoBoot/wiki)
 
+## Projeto Final
+
++ Commits: [https://github.com/escolapirata/pirate-landing](https://github.com/escolapirata/pirate-landing)
+
