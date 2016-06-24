@@ -96,4 +96,5 @@ Proxy em funcionamento (Exercício 5): [https://youtu.be/V2ghomHixKc](https://yo
 ## Projeto Final
 
 + Commits: [https://github.com/escolapirata/pirate-landing](https://github.com/escolapirata/pirate-landing)
-
++ Versão estável: [http://www.escolapirata.com](http://www.escolapirata.com/)
++ Versão desenvolvimento: [https://pirata-landing-mknarciso.c9users.io/](https://pirata-landing-mknarciso.c9users.io/)
