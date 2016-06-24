@@ -65,13 +65,21 @@ Foi implementando um sistema para conexão entre diversos dispositivos e diverso
 
 Foi montado um sistema básico de entrega de SMS para operadoras. Os usuários enviam mensagens à operadora com o destinatário, e podem solicitar à operadora mensagens endereçadas a eles. A operadora além de entregar as mensagens arquiva tanto as não entregues como as já entregues.
 
++ Referências
+
+Mediator: [https://www.youtube.com/watch?v=8DxIpdKd41A](https://www.youtube.com/watch?v=8DxIpdKd41A)
+
+Bridge: [https://www.youtube.com/watch?v=9jIgSsIfh_8](https://www.youtube.com/watch?v=9jIgSsIfh_8)
+
+Factory: [https://www.youtube.com/watch?v=ub0DXaeV6hA](https://www.youtube.com/watch?v=ub0DXaeV6hA)
+
 ## Vídeos
 
 + 2º Bimestre:
 
 Testes em Junit na Calculadora (Exercício 7): [https://youtu.be/q6aF7BypAOQ](https://youtu.be/q6aF7BypAOQ)
 
-Implementações com Design Patterns (Exercício 8): [https://youtu.be/](https://youtu.be/)
+Implementações com Design Patterns (Exercício 8): [https://youtu.be/zUEG0FG6qnU](https://youtu.be/zUEG0FG6qnU)
 
 
 + 1º Bimestre:
